@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شرح ال form</title>
+
+    <style>
+        body {
+            background-color: rgb(200, 16, 200);
+            border: 1.5px solid rgb(28, 3, 31);
+            margin: 0;
+            padding: 0;
+            font-family: Tahoma, sans-serif;
+        }
+
+        h1 { text-align: center; }
+
+        .f { background-color: rgba(0, 255, 255, 0.338); }
+
+        .fo {
+            background-color: rgba(240, 248, 255, 0);
+            color: rgb(255, 247, 247);
+            border: 1.5px solid rgb(2, 183, 244);
+            padding: 5px 5px;
+        }
+
+        section, .all-form {
+            border: 1px solid blue;
+            text-align: center;
+            width: 90%;
+            max-width: 500px;
+            margin: 20px auto;
+            background-color: rgba(108, 106, 103, 0.705);
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        code {
+            background-color: black;
+            color: rgb(254, 255, 252);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            display: inline-block;
+            padding: 5px;
+            margin-top: 10px;
+            direction: ltr;
+        }
+
+        span {
+            display: inline-block;
+            font-weight: bold;
+            color: white;
+            border: 2px solid black;
+            background-color: rgb(121, 121, 117);
+            margin-top: 10px;
+            padding: 3px 8px;
+        }
+
+        ol, li, .wl {
+            text-align: start;
+            color: white;
+        }
+
+        h3 {
+            color: aliceblue;
+            background-color: rgba(25, 91, 145, 0.447);
+            padding: 5px;
+        }
+
+        hr {
+            border: 1.5px solid rgb(17, 22, 22);
+            width: 90%;
+            max-width: 400px;
+        }
+
+        .bold {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        fieldset {
+            border: 2px solid white;
+            padding: 10px;
+        }
+
+        input {
+            padding: 8px;
+            border-radius: 5px;
+            border: none;
+            width: 80%;
+            max-width: 300px;
+            margin-top: 8px;
+        }
+
+        ul { text-align: start; color: white; }
+
+        /* زر الرجوع للأعلى */
+        .top-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 6px;
+            background-color: rgb(2, 183, 244);
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 20px; }
+            code { font-size: 13px; word-wrap: break-word; }
+            input { width: 100%; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1><span class="fo"><span class="f">form</span>شرح الـ</span></h1>
+    </header>
+
+    <section>
+        <h3>formكل ما يخص الـ</h3>
+        <article class="wl">
+            <ol>
+                <li>fieldset</li>
+                <li>legend</li>
+                <li>form</li>
+                <li>input</li>
+            </ol>
+        </article>
+    </section>
+
+    <hr>
+
+    <div class="all-form">
+        <h3>الفورم عبارة عن نموذج إدخال</h3>
+        <span>ويكتب هكذا</span>
+        <br>
+        <code>
+            &lt;form&gt; بداخله العناصر التي سوف نتعرف عليها &lt;/form&gt;
+        </code>
+    </div>
+
+    <section class="fieldset-text">
+        <h3>fieldset</h3>
+        <span>ويكتب هكذا</span>
+        <br>
+        <code>&lt;fieldset&gt; عناصر الفورم &lt;/fieldset&gt;</code>
+        <span>مثال</span><br><br>
+        <fieldset></fieldset>
+    </section>
+
+    <section class="legend-text">
+        <h3>legend</h3>
+        <p>وهي عنوان الـ fieldset</p>
+        <span>ويكتب هكذا</span><br>
+        <code>&lt;legend&gt; عنوان الـ fieldset &lt;/legend&gt;</code>
+        <span>مثال</span><br><br>
+        <fieldset>
+            <legend>عنوان الـ fieldset</legend>
+        </fieldset>
+    </section>
+
+    <section class="input-text">
+        <h3>input</h3>
+        <span class="bold">وله العديد من الأنواع</span>
+        <span>ويكتب هكذا</span><br>
+        <code>&lt;input&gt;</code>
+        <span>مثال</span><br>
+        <input>
+        <hr>
+        <ul>
+            <li>الأنواع الشائعة:</li>
+            <ol>
+                <li>text</li>
+                <li>password</li>
+                <li>number</li>
+                <li>checkbox</li>
+                <li>button</li>
+                <li>radio</li>
+                <li>reset</li>
+                <li>email</li>
+                <li>color</li>
+                <li>file</li>
+            </ol>
+        </ul>
+    </section>
+
+    <!-- text -->
+    <section class="input-text">
+        <h3>input type="text"</h3>
+        <p>إدخال نص مثل اسم المستخدم</p>
+        <code>&lt;input type="text"&gt;</code>
+        <span>مثال</span><br>
+        <input type="text" placeholder="اكتب نص هنا" required>
+    </section>
+
+    <!-- password -->
+    <section class="input-text">
+        <h3>input type="password"</h3>
+        <p>إدخال كلمة المرور</p>
+        <code>&lt;input type="password"&gt;</code>
+        <span>مثال</span><br>
+        <input type="password" placeholder="ادخل كلمة المرور" required>
+    </section>
+
+    <!-- email -->
+    <section class="input-text">
+        <h3>input type="email"</h3>
+        <p>للتحقق من صحة البريد الإلكتروني</p>
+        <code>&lt;input type="email"&gt;</code>
+        <span>مثال</span><br>
+        <input type="email" placeholder="name@gmail.com" required>
+    </section>
+
+    <!-- number -->
+    <section class="input-text">
+        <h3>input type="number"</h3>
+        <p>لإدخال أرقام فقط</p>
+        <code>&lt;input type="number"&gt;</code>
+        <span>مثال</span><br>
+        <input type="number" placeholder="ادخل رقم">
+    </section>
+
+    <!-- radio -->
+    <section class="input-text">
+        <h3>input type="radio"</h3>
+        <p>اختيار واحد فقط من عدة خيارات</p>
+        <code>&lt;input type="radio"&gt;</code>
+        <span>مثال</span><br><br>
+        <label><input type="radio" name="gender"> ذكر</label><br><br>
+        <label><input type="radio" name="gender"> أنثى</label>
+    </section>
+
+    <!-- checkbox -->
+    <section class="input-text">
+        <h3>input type="checkbox"</h3>
+        <p>اختيار أكثر من خيار</p>
+        <code>&lt;input type="checkbox"&gt;</code>
+        <span>مثال</span><br><br>
+        <label><input type="checkbox"> برمجة</label><br><br>
+        <label><input type="checkbox"> تصميم</label>
+    </section>
+
+    <!-- color -->
+    <section class="input-text">
+        <h3>input type="color"</h3>
+        <p>لاختيار لون</p>
+        <code>&lt;input type="color"&gt;</code>
+        <span>مثال</span><br><br>
+        <input type="color">
+    </section>
+
+    <!-- file -->
+    <section class="input-text">
+        <h3>input type="file"</h3>
+        <p>رفع ملفات</p>
+        <code>&lt;input type="file"&gt;</code>
+        <span>مثال</span><br><br>
+        <input type="file">
+    </section>
+
+
+    <!-- زر الرجوع للأعلى -->
+    <button class="top-btn" onclick="scrollToTop()">أعلى الصفحة ↑</button>
+
+    <script>
+        const btn = document.querySelector(".top-btn");
+
+        window.onscroll = function () {
+            if (window.scrollY > 300) btn.style.display = "block";
+            else btn.style.display = "none";
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+    </script>
+
+</body>
+</html>
